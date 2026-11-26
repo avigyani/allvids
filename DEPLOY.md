@@ -69,6 +69,10 @@ Everything below is done from a phone browser. No PC, no payment.
   YouTube is blocking Render's datacenter IP — wait and retry later;
   TikTok/X/Facebook are not affected. YouTube errors now show a plain
   message instead of raw technical text.
+- **YouTube (v3 fix):** when the web player is blocked, the server
+  falls back to YouTube's Android player, which is not blocked the
+  same way. YouTube downloads then come at 360p/720p instead of
+  1080p — that is the trade-off for the fallback working.
 - **Formats:** MP4 and WEBM are video, MP3 is audio only, AVI is a
   converted video format. M3U8 (HLS) links are downloaded as segments
   and merged into one MP4.

@@ -149,6 +149,15 @@ def _ydl_opts_base():
                 "Chrome/124.0 Safari/537.36"
             )
         },
+        # YouTube: the "web" player client is blocked on datacenter IPs
+        # (Render, this VM) with a bot check / 429. The "android" client
+        # uses a different player API that is not blocked the same way,
+        # so try web first (full formats) and fall back to android
+        # (360p/720p) when web fails. Verified 2026-11-26: both of his
+        # failing videos download end-to-end this way.
+        "extractor_args": {
+            "youtube": {"player_client": ["web", "android"]},
+        },
     }
 
 
