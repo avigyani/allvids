@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Video Downloader — Download videos from Instagram, Facebook, X, TikTok, Vimeo &amp; more</title>
+<meta name="description" content="Paste a video link from Instagram, Facebook, X (Twitter), TikTok, Vimeo, YouTube and more, and download it as MP4, MP3, AVI or WEBM — free.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap">
+    <h1>Video Downloader</h1>
+    <p class="tagline">Paste a link. Pick a format. Download. Free.</p>
+  </div>
+</header>
+
+<!-- ================================================================
+     GOOGLE ADSENSE — TOP SLOT
+     To show ads here, paste your real AdSense ad code in place of
+     the placeholder <div> below. You need a Google AdSense account;
+     your publisher ID looks like ca-pub-XXXXXXXXXXXXXXXX.
+     DO NOT invent a publisher ID — leave this empty until you have
+     a real AdSense account, or AdSense will reject the site.
+     Example ad code:
+       <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXXX" crossorigin="anonymous"></script>
+       <ins class="adsbygoogle" style="display:block" data-ad-client="ca-pub-XXXXXXXXXXXXXXXX" data-ad-slot="XXXXXXXXXX" data-ad-format="auto" data-full-width-responsive="true"></ins>
+       <script>(adsbygoogle = window.adsbygoogle || []).push({});</script>
+     ================================================================ -->
+<div class="wrap ad-slot" data-ad-placeholder="top">
+  <span>Advertisement — your AdSense code goes here</span>
+</div>
+
+<main class="wrap">
+  <section class="card downloader">
+    <label for="url-input">Video link</label>
+    <div class="url-row">
+      <input id="url-input" type="url" inputmode="url" autocomplete="off" spellcheck="false"
+             placeholder="Paste a video link — Instagram, Facebook, X, TikTok, Vimeo, YouTube…">
+      <button id="info-btn" type="button">Get video</button>
+    </div>
+
+    <fieldset class="formats">
+      <legend>Download format</legend>
+      <label><input type="radio" name="format" value="mp4" checked> MP4 <small>video</small></label>
+      <label><input type="radio" name="format" value="mp3"> MP3 <small>audio</small></label>
+      <label><input type="radio" name="format" value="avi"> AVI <small>video</small></label>
+      <label><input type="radio" name="format" value="webm"> WEBM <small>video</small></label>
+    </fieldset>
+
+    <p id="status" class="status" role="status" aria-live="polite"></p>
+    <p id="error" class="error" role="alert" hidden></p>
+
+    <div id="result" class="result" hidden>
+      <img id="result-thumb" alt="" hidden>
+      <div class="result-info">
+        <p id="result-title" class="result-title"></p>
+        <p id="result-meta" class="result-meta"></p>
+        <a id="download-btn" class="download-btn" href="#" download>Download</a>
+        <p class="hint">If the download does not start, check your browser's download bar or try again.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Supported platforms</h2>
+    <ul class="platforms">
+      <li>Instagram</li><li>Facebook</li><li>X (Twitter)</li><li>TikTok</li>
+      <li>Vimeo</li><li>YouTube</li><li>Dailymotion</li><li>Reddit</li>
+      <li>Twitch</li><li>+ 1000 more sites</li>
+    </ul>
+    <p class="fineprint">M3U8 (HLS) links are downloaded as segments and merged into a single MP4 file.</p>
+  </section>
+
+  <section class="card">
+    <h2>How it works</h2>
+    <ol class="steps">
+      <li>Copy the link of the video you want.</li>
+      <li>Paste it above and tap <strong>Get video</strong>.</li>
+      <li>Pick a format, then tap <strong>Download</strong>.</li>
+    </ol>
+    <p class="fineprint">Some platforms block downloads for private, deleted or login-only videos. If a link fails, try again later or try a different link.</p>
+  </section>
+</main>
+
+<!-- ================================================================
+     GOOGLE ADSENSE — BOTTOM SLOT
+     Same instructions as the top slot: paste your real AdSense ad
+     code here once you have an AdSense account and publisher ID.
+     ================================================================ -->
+<div class="wrap ad-slot" data-ad-placeholder="bottom">
+  <span>Advertisement — your AdSense code goes here</span>
+</div>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p><strong>Copyright notice:</strong> only download videos you own or that are free to use. Respect creators' rights and each platform's terms of use.</p>
+    <p class="fineprint">Video Downloader — free tool. This site is not affiliated with Instagram, Facebook, X, TikTok, Vimeo or YouTube.</p>
+  </div>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>

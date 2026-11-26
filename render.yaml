@@ -1,0 +1,10 @@
+# Render Blueprint — deploys the Video Downloader as a free web service.
+# In the Render dashboard: New > Blueprint, then point it at your GitHub repo.
+services:
+  - type: web
+    name: video-downloader
+    runtime: docker
+    dockerfilePath: ./Dockerfile
+    plan: free
+    healthCheckPath: /api/health
+    envVars: []
