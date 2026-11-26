@@ -64,6 +64,11 @@ Everything below is done from a phone browser. No PC, no payment.
   plan. Instagram and Facebook sometimes block the server (login wall or
   bot check) — the site then shows a clear error. This is a limit of the
   platforms, not a bug in the site.
+- **YouTube (v2 fix):** the server now runs a PO token provider so
+  YouTube's bot check can pass. If YouTube still fails on Render,
+  YouTube is blocking Render's datacenter IP — wait and retry later;
+  TikTok/X/Facebook are not affected. YouTube errors now show a plain
+  message instead of raw technical text.
 - **Formats:** MP4 and WEBM are video, MP3 is audio only, AVI is a
   converted video format. M3U8 (HLS) links are downloaded as segments
   and merged into one MP4.

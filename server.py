@@ -115,6 +115,14 @@ def _classify_error(exc):
             "This video is private, deleted or no longer available."
         )
     if any(k in low for k in (
+        "failed to extract any player response", "player response",
+        "po token", "proof of origin",
+    )):
+        return 502, "youtube_blocked", (
+            "YouTube is blocking downloads from this server right now. "
+            "Please try again in a while, or try a TikTok, X or Facebook link."
+        )
+    if any(k in low for k in (
         "sign in to confirm", "confirm you're not a bot", "login required",
         "log in", "cookies", "rate-limit", "too many requests",
         "unable to download", "http error 429", "http error 403",
